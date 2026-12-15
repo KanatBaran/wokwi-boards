@@ -8,7 +8,7 @@
   "width": 25.4,
   "height": 63.5,
   "mcuAttrs": {
-    "flashSize": "8",
+    "flashSize": "4",
     "psramSize": "8",
     "psramType": "octal",
     "serialInterface": "USB_SERIAL_JTAG"
